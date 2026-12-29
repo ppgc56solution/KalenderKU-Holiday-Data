@@ -12,6 +12,126 @@
       "date": "2027-01-05",
       "name": "Isra Mikraj Nabi Muhammad SAW",
       "type": "NATIONAL"
+    },
+    {
+      "date": "2027-02-05",
+      "name": "Cuti Bersama Imlek",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Tahun Baru Imlek",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Hari Suci Nyepi",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Cuti Bersama Idulfitri",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Hari Raya Idulfitri",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Hari Raya Idulfitri",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-03-12",
+      "name": "Cuti Bersama Idulfitri",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Cuti Bersama Idulfitri",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Cuti Bersama Wafat Yesus Kristus",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Wafat Yesus Kristus",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Hari Paskah",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Hari Buruh Internasional",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Kenaikan Yesus Kristus",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Hari Raya Iduladha",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-05-18",
+      "name": "Cuti Bersama Iduladha",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-05-19",
+      "name": "Cuti Bersama Waisak",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Hari Raya Waisak",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Hari Lahir Pancasila",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Tahun Baru Islam",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Maulid Nabi Muhammad SAW",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Hari Kemerdekaan RI",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Cuti Bersama Natal",
+      "type": "COLLECTIVE_LEAVE"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Hari Raya Natal",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Isra Mikraj Nabi Muhammad SAW",
+      "type": "NATIONAL"
     }
   ]
 }
