@@ -1,0 +1,17 @@
+{
+  "year": 2027,
+  "version": 1,
+  "source": "SKB_3_MENTERI",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Tahun Baru Masehi",
+      "type": "NATIONAL"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Isra Mikraj Nabi Muhammad SAW",
+      "type": "NATIONAL"
+    }
+  ]
+}
